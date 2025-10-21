@@ -1,0 +1,31 @@
+# Local Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Exclude override files (optional)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Sensitive files (optional if you use them)
+secret.tfvars
+*.auto.tfvars
+
+# Ignore any backup files from editors
+*~
+
+# Ignore IDE/editor folders (optional)
+.vscode/
+.idea/
+*.iml
